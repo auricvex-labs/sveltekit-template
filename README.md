@@ -1,6 +1,6 @@
 # sveltekit-template
 
-[![CI](https://github.com/auricvex/sveltekit-template/actions/workflows/ci.yml/badge.svg)](https://github.com/auricvex/sveltekit-template/actions/workflows/ci.yml)
+[![CI](https://github.com/auricvex-labs/sveltekit-template/actions/workflows/ci.yml/badge.svg)](https://github.com/auricvex-labs/sveltekit-template/actions/workflows/ci.yml)
 
 An opinionated SvelteKit dashboard template: a sidebar shell, a typed
 server-side API boundary, one deletable example feature, and a strict
