@@ -376,7 +376,7 @@ operator-visible signal. Choosing:
   redaction, and canonicalization bound abuse but do not
   prevent forged telemetry or upstream cost. Read spectro's
   relay-security documentation (in the
-  [spectro-js repository](https://github.com/auricvex/spectro-js),
+  [spectro-js repository](https://github.com/auricvex-labs/spectro-js),
   `docs/relay-security.md`) before enabling it.
 
 Set exactly one of the two: if both are set, `relayAuth` wins
